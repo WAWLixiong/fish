@@ -1,0 +1,11 @@
+{
+  "modelVersion": "26.0.0",
+  "description": "A living, fully procedural aquarium for HarmonyOS (XComponent + NDK + OpenGL ES 3.0).",
+  "license": "Apache-2.0",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25",
+    "@ohos/hamock": "1.0.0"
+  }
+}

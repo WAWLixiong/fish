@@ -1,0 +1,56 @@
+{
+  app: {
+    signingConfigs: [
+      {
+        name: 'default',
+        type: 'HarmonyOS',
+        material: {
+          certpath: 'C:\\Users\\zzlion\\.ohos\\config\\default_Fish_fvZt8wC6KD7YBwrFQtmBlsgGUDJHlhnOHvJvpW6gmaY=.cer',
+          keyAlias: 'debugKey',
+          keyPassword: '0000001ace1edf2d1f409af259d4e193a8ae07db2372fb41e909bc922e52c78d005635f5a7a5df7a0d9b',
+          profile: 'C:\\Users\\zzlion\\.ohos\\config\\default_Fish_fvZt8wC6KD7YBwrFQtmBlsgGUDJHlhnOHvJvpW6gmaY=.p7b',
+          signAlg: 'SHA256withECDSA',
+          storeFile: 'C:\\Users\\zzlion\\.ohos\\config\\default_Fish_fvZt8wC6KD7YBwrFQtmBlsgGUDJHlhnOHvJvpW6gmaY=.p12',
+          storePassword: '0000001ace1edf2d1f409af259d4e193a8ae07db2372fb41e909bc922e52c78d005635f5a7a5df7a0d9b',
+        },
+      },
+    ],
+    products: [
+      {
+        name: 'default',
+        signingConfig: 'default',
+        targetSdkVersion: '26.0.0',
+        compatibleSdkVersion: '26.0.0',
+        runtimeOS: 'HarmonyOS',
+        buildOption: {
+          strictMode: {
+            caseSensitiveCheck: true,
+            useNormalizedOHMUrl: true,
+          },
+        },
+      },
+    ],
+    buildModeSet: [
+      {
+        name: 'debug',
+      },
+      {
+        name: 'release',
+      },
+    ],
+  },
+  modules: [
+    {
+      name: 'entry',
+      srcPath: './entry',
+      targets: [
+        {
+          name: 'default',
+          applyToProducts: [
+            'default',
+          ],
+        },
+      ],
+    },
+  ],
+}

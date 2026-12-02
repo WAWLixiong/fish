@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "生态鱼缸 - 基于 OpenGL ES 的实时鱼群模拟"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "生态鱼缸"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "生态鱼缸"
+    }
+  ]
+}
